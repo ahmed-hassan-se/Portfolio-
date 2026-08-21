@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <title>Hassan | Beginner Web Developer Portfolio</title>
+</head>
+
+<body>
+
+  <!-- Sticky Header Navigation -->
+  <header>
+    <a href="#home" class="logo">Hassan.</a>
+    <nav id="nav-links">
+      <a href="#home" class="active">Home</a>
+      <a href="#work">My Work</a>
+      <a href="#stack">My Stack</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-toggle" id="menu-btn" aria-label="Toggle Menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </header>
+
+  <!-- Home (Hero) Section -->
+  <section id="home" class="home">
+    <div class="home-content">
+      <span class="greeting">Hi, it's</span>
+      <h1><span>Hassan</span></h1>
+      <h3 class="typing-text">I'm a <span>Web Developer</span></h3>
+      <p>I build clean, fast, and responsive websites. I love learning new technologies and turning creative ideas into
+        functional code.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn primary-btn">Hire me <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#work" class="btn secondary-btn">View Work</a>
+      </div>
+      <div class="social-icons">
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+    <div class="home-img">
+      <img src="img1.jpg" alt="Hassan's Portrait">
+    </div>
+  </section>
+
+  <!-- My Work Section -->
+  <section id="work" class="work-section">
+    <h2 class="section-title">My Work</h2>
+    <p class="section-subtitle">Here are some of my recent beginner coding projects</p>
+
+    <div class="project-grid">
+      <!-- Project 1 -->
+      <div class="project-card">
+        <div class="project-image">
+          <img src="tik tak toe.jfif" alt="Tic Tac Toe game interface preview">
+        </div>
+        <div class="project-header">
+          <span class="project-category"><i class="fa-solid fa-gamepad"></i> Game Development</span>
+        </div>
+        <h3>Tic Tac Toe</h3>
+        <p>A fun, interactive 2-player web game. Built to practice JavaScript logic, DOM manipulation, and dynamic state
+          management.</p>
+        <div class="project-tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+        <a href="../tic%20tac%20toe/index.html" class="project-btn">Check out <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card">
+        <div class="project-image">
+          <img src="guess-number-preview.svg" alt="Guess The Number game interface preview">
+        </div>
+        <div class="project-header">
+          <span class="project-category"><i class="fa-solid fa-brain"></i> JavaScript Logic</span>
+        </div>
+        <h3>Guess The Number</h3>
+        <p>A mathematical guessing game where the player tries to guess the correct number within a limited number of
+          moves.</p>
+        <div class="project-tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+        <a href="../gessthenumber/index.html" class="project-btn">Check out <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+
+     <!-- PROJECT 3 -->
+      <div class="project-card">
+        <div class="project-image">
+          <img src="calculator.jfif" alt="Calculator app interface preview">
+        </div>
+        <div class="project-header">
+          <span class="project-category"><i class="fa-solid fa-calculator"></i> Utility App</span>
+        </div>
+        <h3>Calculator</h3>
+        <p>A simple and responsive calculator for performing basic arithmetic operations with a clean interface and easy-to-use buttons.</p>
+        <div class="project-tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+        <a href="../calculator/index.html" class="project-btn">Check out <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card">
+        <div class="project-image">
+          <img src="hangman-preview.svg" alt="Hangman game interface preview">
+        </div>
+        <div class="project-header">
+          <span class="project-category"><i class="fa-solid fa-font"></i> Word Game</span>
+        </div>
+        <h3>Hangman</h3>
+        <p>A simple word guessing game with a letter keyboard, limited attempts, and a new-word button.</p>
+        <div class="project-tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+        <a href="../hangman/index.html" class="project-btn">Check out <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- My Stack Section -->
+  <section id="stack" class="stack-section">
+    <h2 class="section-title">My Stack</h2>
+    <p class="section-subtitle">The tools and technologies I use to build websites</p>
+
+    <div class="stack-grid">
+      <div class="stack-card">
+        <i class="fa-brands fa-html5 icon-html"></i>
+        <h4>HTML5</h4>
+        <p>Semantic markup and structural standards</p>
+      </div>
+      <div class="stack-card">
+        <i class="fa-brands fa-css3-alt icon-css"></i>
+        <h4>CSS3</h4>
+        <p>Responsive layout, flexbox, and modern designs</p>
+      </div>
+      <div class="stack-card">
+        <i class="fa-brands fa-js icon-js"></i>
+        <h4>JavaScript</h4>
+        <p>Interactive pages, functions, and state control</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <h2 class="section-title">Get in Touch</h2>
+    <p class="section-subtitle">Feel free to message me! I am open to junior opportunities and collaborations.</p>
+
+    <div class="contact-container">
+      <form class="contact-form" action="#" method="POST"
+        onsubmit="event.preventDefault(); alert('Message sent! Thank you for reaching out.');">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Ahmed Hassan" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="Ahmedhassan@example.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="Project collaboration request" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Let me know how I can help..."
+            required></textarea>
+        </div>
+        <button type="submit" class="btn submit-btn">
+          Send Message <i class="fa-solid fa-paper-plane"></i>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Hassan. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Simple JS for Mobile Nav Toggle -->
+  <script src="script.js"></script>
+</body>
+
+</html>

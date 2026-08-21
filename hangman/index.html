@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hangman Game</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game-card">
+    <p class="eyebrow">Word game</p>
+    <h1>Hangman</h1>
+    <p class="instructions">Guess the hidden word before you run out of attempts.</p>
+
+    <div class="game-info">
+      <div class="hangman" aria-label="Hangman drawing">
+        <span class="gallows gallows-top"></span>
+        <span class="gallows gallows-side"></span>
+        <span class="gallows gallows-bottom"></span>
+        <span class="rope"></span>
+        <span class="body head"></span>
+        <span class="body torso"></span>
+        <span class="body arm-left"></span>
+        <span class="body arm-right"></span>
+        <span class="body leg-left"></span>
+        <span class="body leg-right"></span>
+      </div>
+      <div class="status-panel">
+        <p>Attempts left: <strong id="attempts">6</strong></p>
+        <p id="message" class="message" aria-live="polite">Choose a letter to begin.</p>
+      </div>
+    </div>
+
+    <p id="word" class="word" aria-label="Hidden word"></p>
+    <div id="keyboard" class="keyboard" aria-label="Letter choices"></div>
+    <button id="restart" class="restart-button" type="button">New word</button>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

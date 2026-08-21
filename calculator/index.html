@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="ah.css">
+</head>
+
+<body>
+
+<div class="calculator">
+
+    <input type="text" id="display">
+
+    <div class="buttons">
+
+        <button class="btn btn-clear" onclick="clearDisplay()">C</button>
+        <button class="btn btn-secondary" onclick="deleteLast()">⌫</button>
+        <button class="btn btn-operator" onclick="displayValue('%')">%</button>
+        <button class="btn btn-operator" onclick="displayValue('/')">÷</button>
+
+        <button class="btn btn-light" onclick="displayValue('7')">7</button>
+        <button class="btn btn-light" onclick="displayValue('8')">8</button>
+        <button class="btn btn-light" onclick="displayValue('9')">9</button>
+        <button class="btn btn-operator" onclick="displayValue('*')">×</button>
+
+        <button class="btn btn-light" onclick="displayValue('4')">4</button>
+        <button class="btn btn-light" onclick="displayValue('5')">5</button>
+        <button class="btn btn-light" onclick="displayValue('6')">6</button>
+        <button class="btn btn-operator" onclick="displayValue('-')">−</button>
+
+        <button class="btn btn-light" onclick="displayValue('1')">1</button>
+        <button class="btn btn-light" onclick="displayValue('2')">2</button>
+        <button class="btn btn-light" onclick="displayValue('3')">3</button>
+        <button class="btn btn-operator" onclick="displayValue('+')">+</button>
+
+        <button class="btn btn-light zero" onclick="displayValue('0')">0</button>
+        <button class="btn btn-equal" onclick="calculate()">=</button>
+
+    </div>
+
+</div>
+
+<script src="ah.js"></script>
+</body>
+</html>

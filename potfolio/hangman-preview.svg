@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-labelledby="title desc">
+  <title id="title">Hangman game preview</title>
+  <desc id="desc">A hangman word puzzle with letter tiles and a simple gallows.</desc>
+  <rect width="800" height="420" fill="#1c1c1c"/>
+  <circle cx="690" cy="80" r="170" fill="#e8d5c4" opacity=".08"/>
+  <text x="55" y="62" fill="#e8d5c4" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="4">HANGMAN</text>
+  <g fill="none" stroke="#c87a53" stroke-width="8" stroke-linecap="round">
+    <path d="M105 325V110h150M170 110v45M105 145l65-35M105 325h180"/>
+    <circle cx="170" cy="190" r="34"/><path d="M170 224v70m0-52l-38 38m38-38l38 38m-38 14l-35 45m35-45l35 45"/>
+  </g>
+  <g fill="none" stroke="#e8d5c4" stroke-width="5">
+    <path d="M370 290h55M450 290h55M530 290h55M610 290h55"/>
+  </g>
+  <text x="397" y="270" text-anchor="middle" fill="#e8d5c4" font-family="Arial, sans-serif" font-size="34" font-weight="700">C</text>
+  <text x="557" y="270" text-anchor="middle" fill="#c87a53" font-family="Arial, sans-serif" font-size="34" font-weight="700">E</text>
+  <text x="55" y="370" fill="#a3a3a3" font-family="Arial, sans-serif" font-size="18">CATEGORY: WORD GAME</text>
+</svg>
